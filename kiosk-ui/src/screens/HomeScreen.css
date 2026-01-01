@@ -1,0 +1,18 @@
+.home-screen .header {
+  margin-bottom: 40px;
+}
+
+.home-screen .status-indicators {
+  margin-top: 20px;
+}
+
+.home-screen .actions {
+  margin: 40px 0;
+}
+
+.home-screen .instructions {
+  margin-top: 40px;
+  color: #666;
+  line-height: 1.6;
+}
+

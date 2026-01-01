@@ -1,0 +1,16 @@
+[Unit]
+Description=Kiosk Controller Service
+After=network.target cups.service
+
+[Service]
+Type=simple
+User=kiosk
+WorkingDirectory=/opt/kiosk-controller
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/opt/kiosk-controller/venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 7777
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+

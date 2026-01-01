@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f0f0f0;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Common screen styles */
+.home-screen,
+.code-entry-screen,
+.preview-screen,
+.printing-screen,
+.success-screen,
+.error-screen {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px;
+  min-width: 150px;
+  transition: all 0.3s;
+}
+
+button.primary,
+button.action-button.primary {
+  background: #007bff;
+  color: white;
+}
+
+button.primary:hover {
+  background: #0056b3;
+}
+
+button.action-button {
+  background: #28a745;
+  color: white;
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 15px auto;
+  padding: 20px;
+  font-size: 20px;
+}
+
+button.action-button:hover:not(:disabled) {
+  background: #218838;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.status.ok {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 30px;
+  background: #e0e0e0;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.progress {
+  height: 100%;
+  background: #007bff;
+  transition: width 0.3s;
+}
+
+input[type="text"] {
+  padding: 15px;
+  font-size: 24px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  margin: 20px 0;
+  width: 100%;
+  max-width: 300px;
+}
+
+.icon {
+  font-size: 72px;
+  margin-bottom: 20px;
+}
+
+.instructions {
+  margin-top: 30px;
+  color: #666;
+  font-size: 14px;
+}
+
+.job-info {
+  margin: 20px 0;
+  text-align: left;
+}
+
+.job-info p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.preview img {
+  max-width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+

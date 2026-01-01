@@ -1,0 +1,18 @@
+[Unit]
+Description=Kiosk UI Service
+After=kiosk-controller.service
+
+[Service]
+Type=simple
+User=kiosk
+WorkingDirectory=/opt/kiosk-ui
+Environment="DISPLAY=:0"
+Environment="REACT_APP_BACKEND_URL=http://localhost:8000"
+Environment="REACT_APP_CONTROLLER_URL=http://localhost:7777"
+ExecStart=/usr/bin/chromium-browser --kiosk --app=http://localhost:3000 --noerrdialogs --disable-infobars --disable-session-crashed-bubble --disable-restore-session-state
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=graphical.target
+
